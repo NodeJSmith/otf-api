@@ -1,6 +1,6 @@
 [project]
 name = "otf-api"
-version = "0.22.0"
+version = "0.22.1"
 description = "Python OrangeTheory Fitness API Client"
 authors = [{ name = "Jessica Smith", email = "j.smith.git1@gmail.com" }]
 requires-python = ">=3.11"
@@ -50,7 +50,7 @@ dev = [
     "pyyaml>=6.0",
     "respx>=0.21.0",
     "ruff>=0.17.3",
-    "tox==4.68.0",
+    "tox==4.67.21",
     "twine==7.0.0",
 ]
 docs = [
