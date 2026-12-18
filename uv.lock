@@ -1121,14 +1121,14 @@ wheels = [
 
 [[package]]
 name = "mypy-boto3-cognito-identity"
-version = "1.44.0"
+version = "1.45.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "typing-extensions", marker = "python_full_version < '3.12'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/70/ae/0665a5a57d1a3a6a7f1698499558bce0981def189eb9194a341dfb6c7589/mypy_boto3_cognito_identity-1.44.0.tar.gz", hash = "sha256:b6905c9b7dd7cac0e282ca843a9844b57424ecc12a0599e35a564ff0a8b0073f", size = 19511, upload-time = "2026-11-10T21:50:59.151Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/9e/4d/c87bec171eebc737753b9edab6946ec55a567ee67c65c4373b760300f632/mypy_boto3_cognito_identity-1.45.0.tar.gz", hash = "sha256:b6767146523c2bb145d54b94971b086367be359871321f8521adb32154113b27", size = 19617, upload-time = "2026-12-14T22:02:32.138Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/62/80/c55e502d19c12496787eb5d3b642be2b09b3bb0a86373ca5a0adf48381fb/mypy_boto3_cognito_identity-1.44.0-py3-none-any.whl", hash = "sha256:b7f59f29c2508757904dde1c324624e0f0c6f17c5ceacb59fda01e6bef2c4eca", size = 26590, upload-time = "2026-11-10T21:50:56.128Z" },
+    { url = "https://files.pythonhosted.org/packages/88/4f/0b90b07e3c6a7334d41465db077bb2d262fd72190e269cb7cd2d24c5a7b9/mypy_boto3_cognito_identity-1.45.0-py3-none-any.whl", hash = "sha256:6d6376c5ed6fe167a8cd9ba1b62af082257ef8b176cd9eade4352c2dbe0f15d0", size = 26816, upload-time = "2026-12-14T22:02:28.614Z" },
 ]
 
 [[package]]
