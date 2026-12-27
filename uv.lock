@@ -1133,14 +1133,14 @@ wheels = [
 
 [[package]]
 name = "mypy-boto3-cognito-idp"
-version = "1.45.0"
+version = "1.45.8"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "typing-extensions", marker = "python_full_version < '3.12'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/17/50/095c50822a67ac5470f3f09ea973dc66c69bfe3bb768f8ac2d737be7482b/mypy_boto3_cognito_idp-1.45.0.tar.gz", hash = "sha256:7643236b5ad8489e9656386993aa30f07bab2aaf88d59e986414e0d49f80b3ae", size = 62625, upload-time = "2026-12-14T22:02:34.713Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/3e/72/ead7162603b17e6e1eb7ce893821e837991e80e506354dddcec83a1a7fb3/mypy_boto3_cognito_idp-1.45.8.tar.gz", hash = "sha256:07a0baa9100cc05ce2c3ca75321e35a7ce33403633db5a78b4d7ad269edc0dea", size = 63935, upload-time = "2026-12-23T22:07:53.482Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/1f/f3/cbadc4a5afacff10856165e4850cb21fcc2650d2dc9a352db19b1f072806/mypy_boto3_cognito_idp-1.45.0-py3-none-any.whl", hash = "sha256:f02832e75e9b60c4bf94e88ff6bc754e8eb04f0645e4617efb3b05b6efcaf01a", size = 69619, upload-time = "2026-12-14T22:02:32.596Z" },
+    { url = "https://files.pythonhosted.org/packages/bd/5a/1c37ce2c4b0277bc761d2c227cf3403459150a5d8cb3d3ad5ff963a26e24/mypy_boto3_cognito_idp-1.45.8-py3-none-any.whl", hash = "sha256:39488966a0e56196129019bf1b28639939e166d88e57256eeb55e35de35feb76", size = 71001, upload-time = "2026-12-23T22:07:49.347Z" },
 ]
 
 [[package]]
